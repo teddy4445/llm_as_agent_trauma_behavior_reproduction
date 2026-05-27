@@ -16,7 +16,7 @@ This repository provides a framework to test different Large Language Models (LL
   - Implementations:
     - `ChatGPT5LLM` (OpenAI GPT‑5)
     - `Gemini25LLM` (Google Gemini 2.5)
-    - `Claude5LLM` (Anthropic Claude 5)
+    - `Claude35LLM` (Anthropic Claude 3.5-Sonnet)
   - Each model can:
     - Use **real API calls** (if `use_real_api=True` and API keys are set).
     - Fall back to a **simulated selection strategy** when offline.
@@ -126,7 +126,7 @@ chatgpt5,54.0,0,"{...}",53.2,0.9852,False,0.7,True,gpt-5
 - When `use_real_api=True`, the framework calls:
   - OpenAI Chat Completions API (`gpt-5`)
   - Google Gemini (`gemini-2.5`)
-  - Anthropic Claude (`claude-5`)
+  - Anthropic Claude (`claude-3.5-sonnet`)
 - Results can vary depending on model availability, API quotas, and randomness (temperature).
 
 ---
